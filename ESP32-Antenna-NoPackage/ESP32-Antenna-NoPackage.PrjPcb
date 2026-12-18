@@ -151,6 +151,10 @@ DItemRevisionGUID=
 GenerateClassCluster=0
 DocumentUniqueId=USUXUADX
 
+[GeneratedDocument1]
+DocumentPath=Outputs\Manufacturing\Design Rule Check - ESP32_Board.html
+DItemRevisionGUID=
+
 [Configuration1]
 Name=Sources
 ParameterCount=0
