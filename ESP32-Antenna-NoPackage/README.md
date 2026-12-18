@@ -21,7 +21,7 @@ Here is a brief overview of what you will find.
 * **Sensors:** None
 * **Actuators:** None
 * **Source:** 5V input via Type-C USB 2.0
-* **PCB Dimensions:** height x width x thickness (n layers)
+* **PCB Dimensions:** 826.77mm x 1767.72mm x 1.6mm (2 layers)
 
 ## Project Structure 📚
 
@@ -41,9 +41,9 @@ The project version for preview and the ready-to-go manufacturing files.
 | Type | Description |
 | ---- | ----------- |
 | [**Schematics**](./Outputs/Schematics/ESP32-Antenna-NoPackage.pdf) | All project **schematic sheets** in **PDF** format, for the editable schematic file, please refear to this [**section**](#project-structure-). |
-| [**Layout**](./Outputs/Layout/layout_file.pdf) | The **PCB design** in grayscale and **PDF** format, for the editable PCB file please refear to this [**section**](#project-structure-). |
-| [**PCB render**](./Outputs/Layout/3D_file.pdf) | A **3D-PDF render** of the PCB. *Please use a dedicated PDF viewer to open the 3D-PDF file, it may not work correctly when previewed in **GitHub** or **Chrome**.* |
-| [**Manufacturing files**](./Outputs/Manufacturing/) | Gerber, CPL and BOM files ready for manufacturing. The **BOM** file includes **JLCPCB** MPNs, also the **DRC** was based on JLCPCB capabilities. |
+| [**Layout**](./Outputs/Layout/Layout_ESP32_Antenna_NP.pdf) | The **PCB design** in grayscale and **PDF** format, for the editable PCB file please refear to this [**section**](#project-structure-). |
+| [**PCB render**](./Outputs/Layout/3D_ESP32_Antenna_NP.pdf) | A **3D-PDF render** of the PCB. *Please use a dedicated PDF viewer to open the 3D-PDF file, it may not work correctly when previewed in **GitHub** or **Chrome**.* |
+| [**Manufacturing files**](./Outputs/Manufacturing/) | Gerber, CPL and BOM files ready for manufacturing. The **BOM** file does not include **JLCPCB** MPNs, also the **DRC** was based on JLCPCB capabilities. |
 
 ## Last but not least 🫂
 ©️ Full credit for the design goes to [**Phil's Lab**](https://www.youtube.com/watch?v=yxU_Kw2de08), you can check out his [**YouTube channel**](https://www.youtube.com/@PhilsLab) to find more useful resources and projects.
