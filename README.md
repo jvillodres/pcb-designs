@@ -13,8 +13,9 @@ Here is a list of all the projects available in this repository. Feel free to ta
 | Project | Description | Status | Version |
 | :--- | :--- | :--- | :---|
 | [**STM32 with IMU**](./STM32_F4\_w\_MPU6050/) | Development board with IMU for motion processing. | Finished 🟢 | v1.0.0 |
-| [**ESP32 + PCB Antenna (No package)**](./ESP32-Antenna-NoPackage/) | Compact, RF-optimized IoT module without standard packaging. | In progress 🟡 | v0.0.0 |
-| [**Micro PLC**](./PLC_STM32/) | Micro PLC based on STM32 microcontroller. | In progress 🟡 | v0.0.0 |
+| [**ESP32 + PCB Antenna (No package)**](./ESP32-Antenna-NoPackage/) | Compact, RF-optimized IoT module without standard packaging. | Finished 🟢 | v1.0.0 |
+| [**ATMega based Micro PLC**](./PLC-ATMega328P/) | Micro PLC based on ATMega328P microcontroller. | In progress 🟡 | v0.1.0 |
+| [**STM32 based Micro PLC**](./PLC_STM32/) | Micro PLC based on STM32 microcontroller. | In progress 🟡 | v0.0.0 |
 
 
 ---
@@ -49,6 +50,6 @@ Here are some other of my projects related to this repository:
 
 ---
 
-## It wouldn't be complete if we left without a dad joke 🤓
+## Feeling funny 🤓
 
 ![Jokes Card](https://readme-jokes.vercel.app/api?hideBorder)
