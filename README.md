@@ -8,7 +8,7 @@
 
 ## Projects on this repo 📎
 
-Here is a list of all the projects available in this repository. Feel free to take a look at the ones you liked by clicking on their names, there you'll find the schematics, board layout, and manufacturing files. 🌿
+Here is a list of all the projects available in this repository. Feel free to take a look at the ones you like by clicking on their names, there you'll find the schematics, board layout, and manufacturing files. 🌿
 
 | Project | Description | Status | Version |
 | :--- | :--- | :--- | :---|
@@ -46,7 +46,7 @@ Here are some other of my projects related to this repository:
 | Project | Description |
 | ------- | ----------- |
 | [STM32 Firmware libraries](https://github.com/jvillodres/stm32-peripheral-drivers) | Drivers based on STM32 microcontrollers for several external peripherals. |
-| [Firmware projects](#you-might-also-be-interested-on-this-) | Firmware for all the design projects shown in this repository (Not started yet). |
+| [Firmware projects](https://github.com/jvillodres/firmware-projects) | Various purely firmware projects and some for the design projects shown in this repository. |
 
 ---
 
